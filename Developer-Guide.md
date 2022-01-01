@@ -16,7 +16,7 @@
 
 - `largeraids-plugin` - Main plugin module, where most of the code resides
 - `largeraids-1_1*` - Deals with the interaction with NMS packages
-- `largeraids_api` - Contains the API classes for `largeraids-1_1*`, most of which are existing classes in `largeraids-plugin` and are not shaded into the final jar
+- `largeraids_api` - Contains the API classes for `largeraids-1_1*`, most of which are superclasses of classes in `largeraids-1_1*` artifact and are shaded into the final jar
 
 All classes are declared under the package `com.solarrabbit.largeraids.*`, regardless of the module.
 
